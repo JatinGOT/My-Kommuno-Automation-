@@ -1,0 +1,273 @@
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:17:57 pm) =====
+[1/9/2025, 6:18:04 pm] [INFO] (teamLead_login) AUTO_TC_01: Invalid login attempted | STATUS: Passed
+[1/9/2025, 6:18:06 pm] [INFO] (teamLead_login) AUTO_TC_02: No input provided | STATUS: Passed
+[1/9/2025, 6:18:09 pm] [INFO] (teamLead_login) AUTO_TC_03: Valid username, blank password | STATUS: Passed
+[1/9/2025, 6:18:11 pm] [INFO] (teamLead_login) AUTO_TC_04: Blank username, valid password | STATUS: Passed
+[1/9/2025, 6:18:13 pm] [INFO] (teamLead_login) AUTO_TC_05: Valid username, invalid password | STATUS: Passed
+[1/9/2025, 6:18:15 pm] [INFO] (teamLead_login) AUTO_TC_06: Invalid username, valid password | STATUS: Passed
+[1/9/2025, 6:18:17 pm] [INFO] (teamLead_login) AUTO_TC_07: Valid username, special char password | STATUS: Passed
+[1/9/2025, 6:18:19 pm] [INFO] (teamLead_login) AUTO_TC_08: Special char username, valid password | STATUS: Passed
+[1/9/2025, 6:18:21 pm] [INFO] (teamLead_login) AUTO_TC_09: Valid username, short password | STATUS: Passed
+[1/9/2025, 6:18:24 pm] [INFO] (teamLead_login) AUTO_TC_10: Long username & password | STATUS: Passed
+[1/9/2025, 6:18:27 pm] [INFO] (teamLead_login) TL login successful | STATUS: Passed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:19:36 pm) =====
+[1/9/2025, 6:19:45 pm] [INFO] (teamLead_login) TL login successful | STATUS: Passed
+[1/9/2025, 6:19:55 pm] [ERROR] (teamLead_Logout) Logout failed: Waiting for URL to contain "/login"
+Wait timed out after 10029ms | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:21:32 pm) =====
+[1/9/2025, 6:21:39 pm] [INFO] (superAdmin_login) AUTO_TC_01: Invalid login attempted | STATUS: Passed
+[1/9/2025, 6:21:41 pm] [INFO] (superAdmin_login) AUTO_TC_02: No input provided | STATUS: Passed
+[1/9/2025, 6:21:43 pm] [INFO] (superAdmin_login) AUTO_TC_03: Valid username, blank password | STATUS: Passed
+[1/9/2025, 6:21:45 pm] [INFO] (superAdmin_login) AUTO_TC_04: Blank username, valid password | STATUS: Passed
+[1/9/2025, 6:21:48 pm] [INFO] (superAdmin_login) AUTO_TC_05: Valid username, invalid password | STATUS: Passed
+[1/9/2025, 6:21:50 pm] [INFO] (superAdmin_login) AUTO_TC_06: Invalid username, valid password | STATUS: Passed
+[1/9/2025, 6:21:52 pm] [INFO] (superAdmin_login) AUTO_TC_07: Valid username, special char password | STATUS: Passed
+[1/9/2025, 6:21:54 pm] [INFO] (superAdmin_login) AUTO_TC_08: Special char username, valid password | STATUS: Passed
+[1/9/2025, 6:21:56 pm] [INFO] (superAdmin_login) AUTO_TC_09: Valid username, short password | STATUS: Passed
+[1/9/2025, 6:21:58 pm] [INFO] (superAdmin_login) AUTO_TC_10: Long username & password | STATUS: Passed
+[1/9/2025, 6:22:02 pm] [INFO] (superAdmin_login) superAdmin login successful | STATUS: Passed
+[1/9/2025, 6:22:05 pm] [ERROR] (superAdmin_Logout) Logout failed: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:22:24 pm) =====
+[1/9/2025, 6:22:31 pm] [INFO] (enterprise_login) AUTO_TC_01: Invalid login attempted | STATUS: Passed
+[1/9/2025, 6:22:33 pm] [INFO] (enterprise_login) AUTO_TC_02: No input provided | STATUS: Passed
+[1/9/2025, 6:22:35 pm] [INFO] (enterprise_login) AUTO_TC_03: Valid username, blank password | STATUS: Passed
+[1/9/2025, 6:22:38 pm] [INFO] (enterprise_login) AUTO_TC_04: Blank username, valid password | STATUS: Passed
+[1/9/2025, 6:22:40 pm] [INFO] (enterprise_login) AUTO_TC_05: Valid username, invalid password | STATUS: Passed
+[1/9/2025, 6:22:42 pm] [INFO] (enterprise_login) AUTO_TC_06: Invalid username, valid password | STATUS: Passed
+[1/9/2025, 6:22:44 pm] [INFO] (enterprise_login) AUTO_TC_07: Valid username, special char password | STATUS: Passed
+[1/9/2025, 6:22:46 pm] [INFO] (enterprise_login) AUTO_TC_08: Special char username, valid password | STATUS: Passed
+[1/9/2025, 6:22:48 pm] [INFO] (enterprise_login) AUTO_TC_09: Valid username, short password | STATUS: Passed
+[1/9/2025, 6:22:51 pm] [INFO] (enterprise_login) AUTO_TC_10: Long username & password | STATUS: Passed
+[1/9/2025, 6:22:54 pm] [INFO] (enterprise_login) Enterprise login successful | STATUS: Passed
+[1/9/2025, 6:22:57 pm] [ERROR] (enterprise_logout) Logout failed: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:23:14 pm) =====
+[1/9/2025, 6:23:20 pm] [INFO] (agent_login) AUTO_TC_01: Invalid login attempted | STATUS: Passed
+[1/9/2025, 6:23:22 pm] [INFO] (agent_login) AUTO_TC_02: No input provided | STATUS: Passed
+[1/9/2025, 6:23:24 pm] [INFO] (agent_login) AUTO_TC_03: Valid username, blank password | STATUS: Passed
+[1/9/2025, 6:23:26 pm] [INFO] (agent_login) AUTO_TC_04: Blank username, valid password | STATUS: Passed
+[1/9/2025, 6:23:28 pm] [INFO] (agent_login) AUTO_TC_05: Valid username, invalid password | STATUS: Passed
+[1/9/2025, 6:23:31 pm] [INFO] (agent_login) AUTO_TC_06: Invalid username, valid password | STATUS: Passed
+[1/9/2025, 6:23:33 pm] [INFO] (agent_login) AUTO_TC_07: Valid username, special char password | STATUS: Passed
+[1/9/2025, 6:23:35 pm] [INFO] (agent_login) AUTO_TC_08: Special char username, valid password | STATUS: Passed
+[1/9/2025, 6:23:37 pm] [INFO] (agent_login) AUTO_TC_09: Valid username, short password | STATUS: Passed
+[1/9/2025, 6:23:39 pm] [INFO] (agent_login) AUTO_TC_10: Long username & password | STATUS: Passed
+[1/9/2025, 6:23:43 pm] [INFO] (agent_login) Agent login successful | STATUS: Passed
+[1/9/2025, 6:23:45 pm] [ERROR] (agent_logout) Logout failed: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:24:00 pm) =====
+[1/9/2025, 6:24:06 pm] [INFO] (admin_login) AUTO_TC_01: Invalid login attempted | STATUS: Passed
+[1/9/2025, 6:24:08 pm] [INFO] (admin_login) AUTO_TC_02: No input provided | STATUS: Passed
+[1/9/2025, 6:24:10 pm] [INFO] (admin_login) AUTO_TC_03: Valid username, blank password | STATUS: Passed
+[1/9/2025, 6:24:13 pm] [INFO] (admin_login) AUTO_TC_04: Blank username, valid password | STATUS: Passed
+[1/9/2025, 6:24:15 pm] [INFO] (admin_login) AUTO_TC_05: Valid username, invalid password | STATUS: Passed
+[1/9/2025, 6:24:17 pm] [INFO] (admin_login) AUTO_TC_06: Invalid username, valid password | STATUS: Passed
+[1/9/2025, 6:24:19 pm] [INFO] (admin_login) AUTO_TC_07: Valid username, special char password | STATUS: Passed
+[1/9/2025, 6:24:21 pm] [INFO] (admin_login) AUTO_TC_08: Special char username, valid password | STATUS: Passed
+[1/9/2025, 6:24:23 pm] [INFO] (admin_login) AUTO_TC_09: Valid username, short password | STATUS: Passed
+[1/9/2025, 6:24:26 pm] [INFO] (admin_login) AUTO_TC_10: Long username & password | STATUS: Passed
+[1/9/2025, 6:24:29 pm] [INFO] (admin_login) Admin login successful | STATUS: Passed
+[1/9/2025, 6:24:32 pm] [ERROR] (Admin_logout) Logout failed: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:27:00 pm) =====
+[1/9/2025, 6:27:07 pm] [INFO] (admin_login) Admin login successful | STATUS: Passed
+[1/9/2025, 6:27:09 pm] [ERROR] (Admin_logout) Logout failed: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:27:16 pm) =====
+[1/9/2025, 6:27:26 pm] [ERROR] (admin_login) Admin login failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:27:26 pm] [ERROR] (Admin_logout) Logout failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:27:29 pm) =====
+[1/9/2025, 6:27:36 pm] [INFO] (admin_login) Admin login successful | STATUS: Passed
+[1/9/2025, 6:27:38 pm] [ERROR] (Admin_logout) Logout failed: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:28:23 pm) =====
+[1/9/2025, 6:28:33 pm] [ERROR] (admin_login) Admin login failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:28:33 pm] [ERROR] (Admin_logout) Logout failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:28:37 pm) =====
+[1/9/2025, 6:28:44 pm] [INFO] (admin_login) Admin login successful | STATUS: Passed
+[1/9/2025, 6:28:46 pm] [ERROR] (Admin_logout) Logout failed: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:29:24 pm) =====
+[1/9/2025, 6:29:31 pm] [INFO] (admin_login) Admin login successful | STATUS: Passed
+[1/9/2025, 6:29:32 pm] [ERROR] (Admin_logout) Logout failed: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:29:42 pm) =====
+[1/9/2025, 6:29:53 pm] [INFO] (admin_login) Admin login successful | STATUS: Passed
+[1/9/2025, 6:29:55 pm] [ERROR] (Admin_logout) Logout failed: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:30:58 pm) =====
+[1/9/2025, 6:31:09 pm] [INFO] (admin_login) Admin login successful | STATUS: Passed
+[1/9/2025, 6:31:12 pm] [ERROR] (Admin_logout) Logout failed: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:32:13 pm) =====
+[1/9/2025, 6:32:18 pm] [ERROR] (agent_login) AUTO_TC_01 failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:32:18 pm] [ERROR] (agent_login) AUTO_TC_02 failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:32:18 pm] [ERROR] (agent_login) AUTO_TC_03 failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:32:18 pm] [ERROR] (agent_login) AUTO_TC_04 failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:32:18 pm] [ERROR] (agent_login) AUTO_TC_05 failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:32:18 pm] [ERROR] (agent_login) AUTO_TC_06 failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:32:18 pm] [ERROR] (agent_login) AUTO_TC_07 failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:32:18 pm] [ERROR] (agent_login) AUTO_TC_08 failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:32:18 pm] [ERROR] (agent_login) AUTO_TC_09 failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:32:18 pm] [ERROR] (agent_login) AUTO_TC_10 failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:32:18 pm] [ERROR] (agent_login) Agent login failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:32:18 pm] [ERROR] (agent_logout) Logout failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:32:28 pm) =====
+[1/9/2025, 6:32:41 pm] [INFO] (agent_login) Agent login successful | STATUS: Passed
+[1/9/2025, 6:32:42 pm] [ERROR] (agent_logout) Logout failed: stale element reference: stale element not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:33:00 pm) =====
+[1/9/2025, 6:33:27 pm] [ERROR] (agent_login) Agent login failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:33:27 pm] [ERROR] (agent_logout) Logout failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:33:30 pm) =====
+[1/9/2025, 6:33:46 pm] [ERROR] (agent_login) Agent login failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:33:46 pm] [ERROR] (agent_logout) Logout failed: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:33:57 pm) =====
+[1/9/2025, 6:34:05 pm] [INFO] (agent_login) Agent login successful | STATUS: Passed
+[1/9/2025, 6:34:06 pm] [ERROR] (agent_logout) Logout failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:34:51 pm) =====
+[1/9/2025, 6:34:59 pm] [INFO] (agent_login) Agent login successful | STATUS: Passed
+[1/9/2025, 6:35:10 pm] [ERROR] (agent_logout) Logout failed: Waiting until element is visible
+Wait timed out after 10199ms | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:35:14 pm) =====
+[1/9/2025, 6:35:24 pm] [INFO] (agent_login) Agent login successful | STATUS: Passed
+[1/9/2025, 6:35:37 pm] [INFO] (agent_logout) Logout successful | STATUS: Passed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:35:42 pm) =====
+[1/9/2025, 6:35:51 pm] [INFO] (agent_login) Agent login successful | STATUS: Passed
+[1/9/2025, 6:36:02 pm] [ERROR] (agent_logout) Logout failed: Waiting until element is visible
+Wait timed out after 10147ms | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:36:05 pm) =====
+[1/9/2025, 6:36:13 pm] [INFO] (agent_login) Agent login successful | STATUS: Passed
+[1/9/2025, 6:36:19 pm] [INFO] (agent_logout) Logout successful | STATUS: Passed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:36:41 pm) =====
+[1/9/2025, 6:36:49 pm] [INFO] (agent_login) Agent login successful | STATUS: Passed
+[1/9/2025, 6:36:51 pm] [ERROR] (agent_logout) Logout failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:38:39 pm) =====
+[1/9/2025, 6:38:55 pm] [ERROR] (agent_login) Agent login failed: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+[1/9/2025, 6:38:55 pm] [ERROR] (agent_logout) Logout failed: invalid session id | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:39:00 pm) =====
+[1/9/2025, 6:39:08 pm] [INFO] (agent_login) Agent login successful | STATUS: Passed
+[1/9/2025, 6:39:13 pm] [INFO] (agent_logout) Logout successful | STATUS: Passed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:39:45 pm) =====
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:40:03 pm) =====
+[1/9/2025, 6:40:10 pm] [ERROR] (admin_login) Admin login failed: Expected admin_login Insights page, but got: https://staging-ccs.wringg.com/kwui/#!/login | STATUS: Failed
+[1/9/2025, 6:40:18 pm] [INFO] (agent_logout) Logout successful | STATUS: Passed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:41:08 pm) =====
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:41:21 pm) =====
+[1/9/2025, 6:41:29 pm] [INFO] (admin_login) Admin login successful | STATUS: Passed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:42:17 pm) =====
+[1/9/2025, 6:42:24 pm] [INFO] (admin_login) Admin login successful | STATUS: Passed
+[1/9/2025, 6:42:33 pm] [ERROR] (agent_logout) Logout failed: element click intercepted: Element <a class="dropdown-item" ng-click="signOut()">...</a> is not clickable at point (1504, 201). Other element would receive the click: <a class="dropdown-item ng-scope" ng-click="viewSettings()" ng-if="currentRole=='client'">...</a>
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (1/9/2025, 6:42:39 pm) =====
+[1/9/2025, 6:42:45 pm] [INFO] (admin_login) Admin login successful | STATUS: Passed
+[1/9/2025, 6:42:51 pm] [INFO] (agent_logout) Logout successful | STATUS: Passed

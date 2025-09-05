@@ -1,0 +1,444 @@
+[02-09-2025 17:08:03] Forget.js -> Forget Password functionality : Passed
+
+==== SUMMARY (02-09-2025 17:08:03) ====
+Module: Forget.js
+Total: 1, Passed: 1, Failed: 0
+
+
+.***********************************************************************
+[02-09-2025 17:48:35] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 17:48:45] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 17:48:45) ====
+Module: forgot_password.js
+Total: 2, Passed: 1, Failed: 1
+
+
+.***********************************************************************
+[02-09-2025 17:51:41] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 17:51:51] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 17:51:51) ====
+Module: forgot_password.js
+Total: 2, Passed: 1, Failed: 1
+
+
+.***********************************************************************
+[02-09-2025 17:54:01] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 17:54:02] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 17:54:04] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 17:54:04] forgot_password.js -> Waiting for manual OTP entry: Pending
+[02-09-2025 17:54:05] forgot_password.js -> OTP entered manually: Passed
+[02-09-2025 17:54:07] forgot_password.js -> Clicked on Validate OTP button: Passed
+[02-09-2025 17:54:07] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 17:54:07) ====
+Module: forgot_password.js
+Total: 7, Passed: 5, Failed: 2
+
+
+.***********************************************************************
+[02-09-2025 17:56:17] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 17:56:18] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 17:56:21] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 17:56:21] forgot_password.js -> Waiting for manual OTP entry: Pending
+[02-09-2025 17:56:21] forgot_password.js -> OTP entered manually: Passed
+[02-09-2025 17:56:23] forgot_password.js -> Clicked on Validate OTP button: Passed
+[02-09-2025 17:56:23] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 17:56:23) ====
+Module: forgot_password.js
+Total: 7, Passed: 5, Failed: 2
+
+
+.***********************************************************************
+[02-09-2025 18:01:57] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:01:58] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:02:00] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:02:00] forgot_password.js -> Waiting for manual OTP entry and validate click: Pending
+[02-09-2025 18:02:00] forgot_password.js -> User validated OTP manually: Passed
+[02-09-2025 18:02:01] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 18:02:01) ====
+Module: forgot_password.js
+Total: 6, Passed: 4, Failed: 2
+
+
+.***********************************************************************
+[02-09-2025 18:05:41] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:05:42] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:05:44] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:05:44] forgot_password.js -> Waiting for manual OTP entry and Validate click: Pending
+[02-09-2025 18:05:44] forgot_password.js -> User validated OTP manually: Passed
+[02-09-2025 18:05:44] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 18:05:44) ====
+Module: forgot_password.js
+Total: 6, Passed: 4, Failed: 2
+
+
+.***********************************************************************
+[02-09-2025 18:07:58] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:07:59] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:08:01] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:08:01] forgot_password.js -> Waiting for manual OTP entry and validate click: Pending
+[02-09-2025 18:08:01] forgot_password.js -> User validated OTP manually: Passed
+
+==== SUMMARY (02-09-2025 18:08:01) ====
+Module: forgot_password.js
+Total: 5, Passed: 4, Failed: 1
+
+
+.***********************************************************************
+[02-09-2025 18:09:17] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:09:18] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:09:20] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:09:20] forgot_password.js -> Waiting for manual OTP entry and validate click: Pending
+[02-09-2025 18:09:20] forgot_password.js -> User validated OTP manually: Passed
+
+==== SUMMARY (02-09-2025 18:09:20) ====
+Module: forgot_password.js
+Total: 5, Passed: 4, Failed: 1
+
+
+.***********************************************************************
+[02-09-2025 18:09:43] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:09:44] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:09:46] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:09:46] forgot_password.js -> Waiting for manual OTP entry and validate click: Pending
+[02-09-2025 18:09:46] forgot_password.js -> User validated OTP manually: Passed
+
+==== SUMMARY (02-09-2025 18:09:46) ====
+Module: forgot_password.js
+Total: 5, Passed: 4, Failed: 1
+
+
+.***********************************************************************
+[02-09-2025 18:18:35] forgot_password.js -> Forgot Password flow started: Started
+[02-09-2025 18:18:50] forgot_password.js -> Forgot Password flow failed: Failed
+
+==== SUMMARY (02-09-2025 18:18:50) ====
+Module: forgot_password.js
+Total: 2, Passed: 0, Failed: 2
+
+
+.***********************************************************************
+[02-09-2025 18:22:54] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:22:55] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:22:57] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:22:57] forgot_password.js -> Waiting for manual OTP entry and validate click: Pending
+[02-09-2025 18:22:57] forgot_password.js -> User validated OTP manually: Passed
+
+==== SUMMARY (02-09-2025 18:22:57) ====
+Module: forgot_password.js
+Total: 5, Passed: 4, Failed: 1
+
+
+.***********************************************************************
+[02-09-2025 18:23:54] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:23:55] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:23:57] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:23:57] forgot_password.js -> Waiting for manual OTP entry and validate click: Pending
+[02-09-2025 18:23:57] forgot_password.js -> User validated OTP manually: Passed
+[02-09-2025 18:23:57] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 18:23:57) ====
+Module: forgot_password.js
+Total: 6, Passed: 4, Failed: 2
+
+
+.***********************************************************************
+[02-09-2025 18:24:30] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:24:31] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:24:34] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:24:34] forgot_password.js -> Waiting for manual OTP entry and validate click: Pending
+[02-09-2025 18:24:34] forgot_password.js -> User validated OTP manually: Passed
+[02-09-2025 18:24:34] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 18:24:34) ====
+Module: forgot_password.js
+Total: 6, Passed: 4, Failed: 2
+
+
+.***********************************************************************
+[02-09-2025 18:27:29] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:27:30] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:27:33] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:27:33] forgot_password.js -> Waiting for manual OTP entry and validate click: Pending
+[02-09-2025 18:27:33] forgot_password.js -> User validated OTP manually: Passed
+[02-09-2025 18:27:33] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 18:27:33) ====
+Module: forgot_password.js
+Total: 6, Passed: 4, Failed: 2
+
+
+.***********************************************************************
+[02-09-2025 18:32:15] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:32:16] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:32:18] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:32:18] forgot_password.js -> Waiting for manual OTP entry and validate click: Pending
+[02-09-2025 18:32:18] forgot_password.js -> User validated OTP manually: Passed
+[02-09-2025 18:32:18] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 18:32:18) ====
+Module: forgot_password.js
+Total: 6, Passed: 4, Failed: 2
+
+
+.***********************************************************************
+[02-09-2025 18:33:35] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:33:36] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:33:38] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:33:38] forgot_password.js -> Waiting for manual OTP entry: Pending
+[02-09-2025 18:33:38] forgot_password.js -> OTP entered manually: Passed
+[02-09-2025 18:33:40] forgot_password.js -> Clicked on Validate OTP button: Passed
+[02-09-2025 18:33:40] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 18:33:40) ====
+Module: forgot_password.js
+Total: 7, Passed: 5, Failed: 2
+
+
+.***********************************************************************
+[02-09-2025 18:34:11] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:34:12] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:34:14] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:34:14] forgot_password.js -> Waiting for manual OTP entry: Pending
+[02-09-2025 18:34:14] forgot_password.js -> OTP entered manually: Passed
+[02-09-2025 18:34:32] forgot_password.js -> Clicked on Validate OTP button: Passed
+[02-09-2025 18:34:32] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 18:34:32) ====
+Module: forgot_password.js
+Total: 7, Passed: 5, Failed: 2
+
+
+.***********************************************************************
+[02-09-2025 18:34:54] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:34:55] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:34:57] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:34:57] forgot_password.js -> Waiting for manual OTP entry: Pending
+[02-09-2025 18:34:57] forgot_password.js -> OTP entered manually: Passed
+[02-09-2025 18:35:15] forgot_password.js -> Clicked on Validate OTP button: Passed
+[02-09-2025 18:35:15] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 18:35:15) ====
+Module: forgot_password.js
+Total: 7, Passed: 5, Failed: 2
+
+
+.***********************************************************************
+[02-09-2025 18:36:04] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:36:05] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:36:07] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:36:07] forgot_password.js -> Waiting for manual OTP entry: Pending
+[02-09-2025 18:36:25] forgot_password.js -> OTP entered manually: Passed
+[02-09-2025 18:36:43] forgot_password.js -> Clicked on Validate OTP button: Passed
+[02-09-2025 18:36:53] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 18:36:53) ====
+Module: forgot_password.js
+Total: 7, Passed: 5, Failed: 2
+
+
+.***********************************************************************
+[02-09-2025 18:38:36] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[02-09-2025 18:38:37] forgot_password.js -> Entered username/email: Passed
+[02-09-2025 18:38:39] forgot_password.js -> Clicked Submit button: Passed
+[02-09-2025 18:38:39] forgot_password.js -> Waiting for manual OTP entry: Pending
+[02-09-2025 18:38:39] forgot_password.js -> OTP entered manually: Passed
+[02-09-2025 18:38:57] forgot_password.js -> Clicked on Validate OTP button: Passed
+[02-09-2025 18:38:57] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (02-09-2025 18:38:57) ====
+Module: forgot_password.js
+Total: 7, Passed: 5, Failed: 2
+
+
+.***********************************************************************
+[03-09-2025 11:40:57] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 11:40:58] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 11:41:00] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 11:41:00] forgot_password.js -> Waiting for manual OTP entry: Pending
+[03-09-2025 11:41:00] forgot_password.js -> OTP entered manually: Passed
+[03-09-2025 11:41:18] forgot_password.js -> Clicked on Validate OTP button: Passed
+[03-09-2025 11:41:18] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (03-09-2025 11:41:18) ====
+Module: forgot_password.js
+Total: 7, Passed: 5, Failed: 2
+
+
+.***********************************************************************
+[03-09-2025 11:48:03] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 11:48:04] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 11:48:07] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 11:48:07] forgot_password.js -> Waiting for manual OTP entry: Pending
+[03-09-2025 11:48:07] forgot_password.js -> User validated OTP manually (Approach 1): Passed
+[03-09-2025 11:48:07] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (03-09-2025 11:48:07) ====
+Module: forgot_password.js
+Total: 6, Passed: 4, Failed: 2
+
+
+.***********************************************************************
+[03-09-2025 11:48:48] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 11:48:49] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 11:48:51] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 11:48:51] forgot_password.js -> Waiting for manual OTP entry: Pending
+[03-09-2025 11:49:30] forgot_password.js -> User validated OTP manually (Approach 2): Passed
+[03-09-2025 11:49:30] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (03-09-2025 11:49:30) ====
+Module: forgot_password.js
+Total: 6, Passed: 4, Failed: 2
+
+
+.***********************************************************************
+[03-09-2025 11:54:49] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 11:54:50] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 11:54:52] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 11:54:52] forgot_password.js -> Waiting for manual OTP entry: Pending
+[03-09-2025 11:54:54] forgot_password.js -> Clicked Validate OTP after manual entry: Passed
+[03-09-2025 11:54:54] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (03-09-2025 11:54:55) ====
+Module: forgot_password.js
+Total: 6, Passed: 4, Failed: 2
+
+
+.***********************************************************************
+[03-09-2025 11:55:19] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 11:55:20] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 11:55:22] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 11:55:22] forgot_password.js -> Waiting for manual OTP entry: Pending
+[03-09-2025 11:56:35] forgot_password.js -> User validated OTP manually (Approach 2): Passed
+[03-09-2025 11:56:35] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (03-09-2025 11:56:35) ====
+Module: forgot_password.js
+Total: 6, Passed: 4, Failed: 2
+
+
+.***********************************************************************
+[03-09-2025 12:03:41] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 12:03:42] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 12:03:44] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 12:03:44] forgot_password.js -> Waiting for manual OTP entr6y: Pending
+[03-09-2025 12:03:44] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (03-09-2025 12:03:45) ====
+Module: forgot_password.js
+Total: 5, Passed: 3, Failed: 2
+
+
+.***********************************************************************
+[03-09-2025 12:05:21] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 12:05:22] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 12:05:24] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 12:05:24] forgot_password.js -> Waiting for manual OTP entr6y: Pending
+[03-09-2025 12:05:24] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (03-09-2025 12:05:24) ====
+Module: forgot_password.js
+Total: 5, Passed: 3, Failed: 2
+
+
+.***********************************************************************
+[03-09-2025 12:05:59] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 12:06:00] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 12:06:03] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 12:06:03] forgot_password.js -> Waiting for manual OTP entr6y: Pending
+[03-09-2025 12:06:03] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (03-09-2025 12:06:03) ====
+Module: forgot_password.js
+Total: 5, Passed: 3, Failed: 2
+
+
+.***********************************************************************
+[03-09-2025 12:06:38] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 12:06:39] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 12:06:42] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 12:06:42] forgot_password.js -> Waiting for manual OTP entr6y: Pending
+[03-09-2025 12:06:42] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (03-09-2025 12:06:42) ====
+Module: forgot_password.js
+Total: 5, Passed: 3, Failed: 2
+
+
+.***********************************************************************
+[03-09-2025 12:07:24] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 12:07:25] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 12:07:27] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 12:07:27] forgot_password.js -> Waiting for manual OTP entry: Pending
+[03-09-2025 12:10:27] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (03-09-2025 12:10:28) ====
+Module: forgot_password.js
+Total: 5, Passed: 3, Failed: 2
+
+
+.***********************************************************************
+[03-09-2025 12:16:26] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 12:16:27] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 12:16:29] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 12:16:29] forgot_password.js -> Waiting for manual OTP entry: Pending
+[03-09-2025 12:16:29] forgot_password.js -> User validated OTP manually (Approach 2): Passed
+[03-09-2025 12:16:29] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (03-09-2025 12:16:29) ====
+Module: forgot_password.js
+Total: 6, Passed: 4, Failed: 2
+
+
+.***********************************************************************
+[03-09-2025 12:36:39] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 12:36:40] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 12:36:43] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 12:36:43] forgot_password.js -> Waiting for manual OTP entry: Pending
+[03-09-2025 12:36:43] forgot_password.js -> Forget password failed: Failed
+
+==== SUMMARY (03-09-2025 12:36:43) ====
+Module: forgot_password.js
+Total: 5, Passed: 3, Failed: 2
+
+
+.***********************************************************************
+[03-09-2025 12:39:03] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 12:39:05] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 12:39:07] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 12:39:07] forgot_password.js -> Waiting for manual OTP entry: Pending
+[03-09-2025 12:39:42] forgot_password.js -> User validated OTP manually : Passed
+
+==== SUMMARY (03-09-2025 12:39:43) ====
+Module: forgot_password.js
+Total: 5, Passed: 4, Failed: 1
+
+
+.***********************************************************************
+[03-09-2025 12:40:55] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[03-09-2025 12:40:56] forgot_password.js -> Entered username/email: Passed
+[03-09-2025 12:40:58] forgot_password.js -> Clicked Submit button: Passed
+[03-09-2025 12:41:31] forgot_password.js -> User validated OTP manually : Passed
+
+==== SUMMARY (03-09-2025 12:41:31) ====
+Module: forgot_password.js
+Total: 4, Passed: 4, Failed: 0
+
+
+.***********************************************************************
+[05-09-2025 10:21:15] forgot_password.js -> Clicked Forget Username/Password link: Passed
+[05-09-2025 10:21:16] forgot_password.js -> Entered username/email: Passed
+[05-09-2025 10:21:18] forgot_password.js -> Clicked Submit button: Passed
+[05-09-2025 10:22:21] forgot_password.js -> User validated OTP manually : Passed
+
+==== SUMMARY (05-09-2025 10:22:21) ====
+Module: forgot_password.js
+Total: 4, Passed: 4, Failed: 0
+
+
+.***********************************************************************

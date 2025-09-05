@@ -1,0 +1,197 @@
+
+
+===== NEW RUN SCRIPT (2/9/2025, 4:46:41 pm) =====
+
+
+===== NEW RUN SCRIPT (2/9/2025, 5:07:53 pm) =====
+[2/9/2025, 5:08:03 pm] [INFO] (ForgetPassword) AUTO_TC_01:Forget password attempted  | STATUS: Passed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 5:48:25 pm) =====
+[2/9/2025, 5:48:35 pm] [DEB] (forgot_password) AUTO_TC_101: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 5:48:45 pm] [ERR] (forgot_password) Forget password failed: Waiting for element to be located By(css selector, *[name="username"])
+Wait timed out after 10090ms | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 5:51:35 pm) =====
+[2/9/2025, 5:51:41 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 5:51:51 pm] [ERR] (forgot_password) Forget password failed: Waiting for element to be located By(css selector, *[name="username"])
+Wait timed out after 10132ms | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 5:53:49 pm) =====
+[2/9/2025, 5:54:01 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 5:54:02 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 5:54:04 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 5:54:04 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP | STATUS: Pending
+[2/9/2025, 5:54:05 pm] [DEB] (forgot_password) AUTO_TC_4: [User manually entered OTP] | STATUS: Passed
+[2/9/2025, 5:54:07 pm] [DEB] (forgot_password) AUTO_TC_5: Clicked on "Validate OTP" button | STATUS: Passed
+[2/9/2025, 5:54:07 pm] [ERR] (forgot_password) Forget password failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 5:56:05 pm) =====
+[2/9/2025, 5:56:17 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 5:56:18 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 5:56:21 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 5:56:21 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP | STATUS: Pending
+[2/9/2025, 5:56:21 pm] [DEB] (forgot_password) AUTO_TC_4: [User manually entered OTP] | STATUS: Passed
+[2/9/2025, 5:56:23 pm] [DEB] (forgot_password) AUTO_TC_5: Clicked on "Validate OTP" button | STATUS: Passed
+[2/9/2025, 5:56:23 pm] [ERR] (forgot_password) Forget password failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:01:44 pm) =====
+[2/9/2025, 6:01:57 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:01:58 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:02:00 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:02:00 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP & click Validate | STATUS: Pending
+[2/9/2025, 6:02:00 pm] [DEB] (forgot_password) AUTO_TC_5: User validated OTP manually | STATUS: Passed
+[2/9/2025, 6:02:01 pm] [ERR] (forgot_password) Forget password failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:05:32 pm) =====
+[2/9/2025, 6:05:41 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:05:42 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:05:44 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:05:44 pm] [DEB] (forgot_password) AUTO_TC_140: Please enter OTP manually in browser and click Validate. | STATUS: Pending
+[2/9/2025, 6:05:44 pm] [DEB] (forgot_password) AUTO_TC_140: OTP entered & validated manually | STATUS: Passed
+[2/9/2025, 6:05:44 pm] [ERR] (forgot_password) Forget password failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:07:45 pm) =====
+[2/9/2025, 6:07:58 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:07:59 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:08:01 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:08:01 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP & click Validate | STATUS: Pending
+[2/9/2025, 6:08:01 pm] [DEB] (forgot_password) AUTO_TC_5: User validated OTP manually | STATUS: Passed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:09:10 pm) =====
+[2/9/2025, 6:09:17 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:09:18 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:09:20 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:09:20 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP & click Validate | STATUS: Pending
+[2/9/2025, 6:09:20 pm] [DEB] (forgot_password) AUTO_TC_5: User validated OTP manually | STATUS: Passed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:09:36 pm) =====
+[2/9/2025, 6:09:43 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:09:44 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:09:46 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:09:46 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP & click Validate | STATUS: Pending
+[2/9/2025, 6:09:46 pm] [DEB] (forgot_password) AUTO_TC_5: User validated OTP manually | STATUS: Passed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:17:24 pm) =====
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:18:23 pm) =====
+[2/9/2025, 6:18:35 pm] [INFO] (forgot_password) AUTO_TC_140: Forgot Password flow started | STATUS: Started
+[2/9/2025, 6:18:50 pm] [ERR] (forgot_password) AUTO_TC_140: Forgot Password flow failed - TimeoutError: Waiting for element to be located By(xpath, //a[contains(text(),'Forgot Password')])
+Wait timed out after 15083ms | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:22:47 pm) =====
+[2/9/2025, 6:22:54 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:22:55 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:22:57 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:22:57 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP & click Validate | STATUS: Pending
+[2/9/2025, 6:22:57 pm] [DEB] (forgot_password) AUTO_TC_5: User validated OTP manually | STATUS: Passed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:23:39 pm) =====
+[2/9/2025, 6:23:54 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:23:55 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:23:57 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:23:57 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP & click Validate | STATUS: Pending
+[2/9/2025, 6:23:57 pm] [DEB] (forgot_password) AUTO_TC_5: User validated OTP manually | STATUS: Passed
+[2/9/2025, 6:23:57 pm] [ERR] (forgot_password) Forget password failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:24:24 pm) =====
+[2/9/2025, 6:24:30 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:24:31 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:24:34 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:24:34 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP & click Validate | STATUS: Pending
+[2/9/2025, 6:24:34 pm] [DEB] (forgot_password) AUTO_TC_5: User validated OTP manually | STATUS: Passed
+[2/9/2025, 6:24:34 pm] [ERR] (forgot_password) Forget password failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:27:17 pm) =====
+[2/9/2025, 6:27:29 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:27:30 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:27:33 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:27:33 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP & click Validate | STATUS: Pending
+[2/9/2025, 6:27:33 pm] [DEB] (forgot_password) AUTO_TC_5: User validated OTP manually | STATUS: Passed
+[2/9/2025, 6:27:33 pm] [ERR] (forgot_password) Forget password failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:32:02 pm) =====
+[2/9/2025, 6:32:15 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:32:16 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:32:18 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:32:18 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP & click Validate | STATUS: Pending
+[2/9/2025, 6:32:18 pm] [DEB] (forgot_password) AUTO_TC_5: User validated OTP manually | STATUS: Passed
+[2/9/2025, 6:32:18 pm] [ERR] (forgot_password) Forget password failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:33:23 pm) =====
+[2/9/2025, 6:33:35 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:33:36 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:33:38 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:33:38 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP | STATUS: Pending
+[2/9/2025, 6:33:38 pm] [DEB] (forgot_password) AUTO_TC_4: [User manually entered OTP] | STATUS: Passed
+[2/9/2025, 6:33:40 pm] [DEB] (forgot_password) AUTO_TC_5: Clicked on "Validate OTP" button | STATUS: Passed
+[2/9/2025, 6:33:40 pm] [ERR] (forgot_password) Forget password failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:34:05 pm) =====
+[2/9/2025, 6:34:11 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:34:12 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:34:14 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:34:14 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP | STATUS: Pending
+[2/9/2025, 6:34:14 pm] [DEB] (forgot_password) AUTO_TC_4: [User manually entered OTP] | STATUS: Passed
+[2/9/2025, 6:34:32 pm] [DEB] (forgot_password) AUTO_TC_5: Clicked on "Validate OTP" button | STATUS: Passed
+[2/9/2025, 6:34:32 pm] [ERR] (forgot_password) Forget password failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:34:47 pm) =====
+[2/9/2025, 6:34:54 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:34:55 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:34:57 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:34:57 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP | STATUS: Pending
+[2/9/2025, 6:34:57 pm] [DEB] (forgot_password) AUTO_TC_4: [User manually entered OTP] | STATUS: Passed
+[2/9/2025, 6:35:15 pm] [DEB] (forgot_password) AUTO_TC_5: Clicked on "Validate OTP" button | STATUS: Passed
+[2/9/2025, 6:35:15 pm] [ERR] (forgot_password) Forget password failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:35:58 pm) =====
+[2/9/2025, 6:36:04 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:36:05 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:36:07 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:36:07 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP | STATUS: Pending
+[2/9/2025, 6:36:25 pm] [DEB] (forgot_password) AUTO_TC_4: [User manually entered OTP] | STATUS: Passed
+[2/9/2025, 6:36:43 pm] [DEB] (forgot_password) AUTO_TC_5: Clicked on "Validate OTP" button | STATUS: Passed
+[2/9/2025, 6:36:53 pm] [ERR] (forgot_password) Forget password failed: Waiting for element to be located By(xpath, /html/body/div[2]/div/div/div[3]/div/div[1]/form/div[1]/div/input)
+Wait timed out after 10056ms | STATUS: Failed
+
+
+===== NEW RUN SCRIPT (2/9/2025, 6:38:23 pm) =====
+[2/9/2025, 6:38:36 pm] [DEB] (forgot_password) AUTO_TC_1: Clicked on "Forget Username/Password" link | STATUS: Passed
+[2/9/2025, 6:38:37 pm] [DEB] (forgot_password) AUTO_TC_2: Entered username/email | STATUS: Passed
+[2/9/2025, 6:38:39 pm] [DEB] (forgot_password) AUTO_TC_3: Clicked "Submit" button | STATUS: Passed
+[2/9/2025, 6:38:39 pm] [DEB] (forgot_password) AUTO_TC_140: Waiting for user to manually enter OTP | STATUS: Pending
+[2/9/2025, 6:38:39 pm] [DEB] (forgot_password) AUTO_TC_4: [User manually entered OTP] | STATUS: Passed
+[2/9/2025, 6:38:57 pm] [DEB] (forgot_password) AUTO_TC_5: Clicked on "Validate OTP" button | STATUS: Passed
+[2/9/2025, 6:38:57 pm] [ERR] (forgot_password) Forget password failed: element not interactable
+  (Session info: chrome=139.0.7258.155) | STATUS: Failed
